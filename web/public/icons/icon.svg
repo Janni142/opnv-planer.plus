@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ÖPNV Hub">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5a4"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Linie A kommt herein, wechselt die Nummer, faehrt weiter: das Durchbindungs-Symbol -->
+  <path d="M96 200h150a56 56 0 0 1 56 56v0a56 56 0 0 0 56 56h58" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="96" cy="200" r="30" fill="#ffffff"/>
+  <circle cx="416" cy="312" r="30" fill="#ffffff"/>
+  <circle cx="256" cy="256" r="20" fill="#0b1220" stroke="#ffffff" stroke-width="14"/>
+  <rect x="150" y="360" width="212" height="96" rx="26" fill="#ffffff" opacity="0.92"/>
+  <rect x="176" y="382" width="60" height="34" rx="10" fill="#0f172a"/>
+  <rect x="276" y="382" width="60" height="34" rx="10" fill="#0f172a"/>
+  <circle cx="192" cy="440" r="12" fill="#0f172a"/>
+  <circle cx="320" cy="440" r="12" fill="#0f172a"/>
+</svg>

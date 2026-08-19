@@ -1,0 +1,28 @@
+{
+  "name": "ÖPNV Hub – Planer & Community",
+  "short_name": "ÖPNV Hub",
+  "description": "Fahrplanauskunft mit Echtzeitdaten, Community-Durchbindungen, Störungsmeldungen und Neuigkeiten.",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "lang": "de",
+  "dir": "ltr",
+  "categories": ["travel", "navigation", "social"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Verbindung suchen", "short_name": "Planer", "url": "/?tab=planer", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Abfahrten", "short_name": "Abfahrten", "url": "/abfahrten", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Durchbindungen", "short_name": "Durchbindungen", "url": "/durchbindungen", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Störungen melden", "short_name": "Melden", "url": "/stoerungen?melden=1", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
